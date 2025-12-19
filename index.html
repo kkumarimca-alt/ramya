@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Cooking Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <div class="logo-circle">My Cooking<br/>My Style</div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html"class="active">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="icons-and-signin">
+        <button class="icon-btn" aria-hidden="true">🛒</button>
+        <button class="icon-btn" aria-hidden="true">👤</button>
+        <a class="btn-signin" href="signin.html">Sign In</a>
+      </div>
+    </div>
+  </header>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg" role="img" aria-label="Cooking fire background"></div>
+
+    <div class="hero-content container">
+      <h1 class="hero-title">
+        The Best Food<br>
+        For The Best<br>
+        Moments
+      </h1>
+
+      <form class="search" role="search" onsubmit="return false;">
+        <input type="search" placeholder="Search For" aria-label="Search for recipes or classes">
+        <button aria-label="Search">🔍</button>
+      </form>
+
+      <p class="hero-sub">
+        Join interactive online cooking classes and learn delicious recipes from expert chefs in the comfort of your kitchen.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn-outline" href="#">Start Your Free Trial Today</a>
+        <a class="btn-primary" href="#">Browse Classes</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features container" aria-label="Why choose us">
+    <div class="feature">
+      <img src="download (100).png"alt="user">
+  <h3>Registered User</h3>
+    </div>
+    <div class="feature">
+      <img src="Mushroom Pasta Clipart Bundle_ Watercolor Food Art (Digital Download).png"alt="pasta">
+      <h3>Food Recipes</h3>
+    </div>
+    <div class="feature">
+      <img src="🍲👩_🍳 Culinary Adventures Begin_ Master the Art with Cooking Classes in-1.png"alt="chef">
+      <h3>Years of experience</h3>
+    </div>
+    <div class="feature">
+     <img src="Bocuse d'Or Finale 2023.png"alt="chef">
+      <h3>Professional Chef</h3>
+    </div>
+  </section>
+  <br>
+
+  <!-- About / Mission -->
+  <section class="about dark-bg">
+    <div class="container about-inner">
+      <p class="about-text">
+        At <strong class="accent">My Cooking My Style</strong>, we believe cooking should be fun, easy, and accessible to everyone.
+        Whether you’re a beginner or a seasoned foodie, our online classes are designed to help you master techniques,
+        explore world cuisines, and create dishes you’ll be proud of.
+      </p>
+    </div>
+  </section>
+
+  <!-- Gallery / Cards -->
+  <section class="gallery container" aria-label="Gallery">
+    <article class="card">
+      <img src="food vlogger making cooking vlog fan followers success png.png" alt="Food photography">
+    </article>
+
+    <article class="card">
+      <img src="Female and male chefs in iniforms us featuring female, adult, and people.png" alt="Chefs in kitchen">
+    </article>
+
+    <article class="card">
+      <img src="Best Chicken Biryani Recipe_ Spice Up Your Meal.png" alt="Biryani dish">
+    </article>
+
+    <article class="card">
+      <img src="Mother Daughter Bonding in the Kitchen_ Healthy Cooking Moments Together.png" alt="Cooking with kids">
+    </article>
+  </section>
+
+  <!-- Full width promo image -->
+  <section class="promo">
+    <div class="promo-bg" role="img" aria-label="Chef cooking with steam"></div>
+    <div class="promo-text container">
+      <h2>You Will Find Happiness And Food Here</h2>
+    </div>
+  </section>
+  <header class="topbar">
+    <div class="container topbar-inner">
+    
+      <a class="btn-view-all" href="#">View All Classes</a>
+    </div>
+  </header>
+    
+
+  <main class="container page">
+    <section class="course-grid" aria-label="Featured classes">
+      <!-- Course card -->
+      <article class="course-card">
+        <div class="card-media">
+          <img src="Penne all’Arrabbiata — One Pot Pia.png" alt="Italian pasta">
+          <button class="fav" aria-label="Add to favorites">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.8 7.6c0 6.4-8.8 12-8.8 12S3.2 14 3.2 7.6A4.4 4.4 0 0 1 7.6 3.2c1.6 0 3.2.9 4.4 2.3 1.2-1.4 2.8-2.3 4.4-2.3a4.4 4.4 0 0 1 4.4 4.4z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="card-body">
+          <div class="card-head">
+            <h3 class="title">Italian Pasta Perfection</h3>
+            <div class="price">$ 200</div>
+          </div>
+
+          <p class="desc">Fresh handmade pasta & sauces</p>
+
+          <div class="meta">
+            <div class="instructor">
+              <img class="avatar" src="Chief Photos - Download Free High-Quality Pictures _ Freepik.png" alt="Chef avatar">
+              <div class="instr-text">
+                <div class="name">Chef Alon</div>
+                <div class="tag">Online Class</div>
+              </div>
+            </div>
+
+            <div class="rating">
+              <div class="rating-line"></div>
+              <div class="rating-info">
+                <span class="score">4.5</span>
+                <span class="stars">
+                  ★ ★ ★ ★ ☆
+                </span>
+              </div>
+              <button class="goto" aria-label="open class">›</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Course card (copy) -->
+      <article class="course-card">
+        <div class="card-media">
+          <img src="download (99).png" alt="Sushi rolling">
+          <button class="fav" aria-label="Add to favorites">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.8 7.6c0 6.4-8.8 12-8.8 12S3.2 14 3.2 7.6A4.4 4.4 0 0 1 7.6 3.2c1.6 0 3.2.9 4.4 2.3 1.2-1.4 2.8-2.3 4.4-2.3a4.4 4.4 0 0 1 4.4 4.4z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="card-body">
+          <div class="card-head">
+            <h3 class="title">Sushi Rolling Mastery</h3>
+            <div class="price">$ 200</div>
+          </div>
+
+          <p class="desc">Learn authentic Japanese techniques</p>
+
+          <div class="meta">
+            <div class="instructor">
+              <img class="avatar" src="Chief Photos - Download Free High-Quality Pictures _ Freepik.png" alt="Chef avatar">
+              <div class="instr-text">
+                <div class="name">Chef Alon</div>
+                <div class="tag">Online Class</div>
+              </div>
+            </div>
+
+            <div class="rating">
+              <div class="rating-line"></div>
+              <div class="rating-info">
+                <span class="score">4.5</span>
+                <span class="stars">★ ★ ★ ★ ☆</span>
+              </div>
+              <button class="goto" aria-label="open class">›</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Course card (copy) -->
+      <article class="course-card">
+        <div class="card-media">
+          <img src="Authentic Tres Leches Cake Recipe (Three Milk Cake).png" alt="Baking basics">
+          <button class="fav" aria-label="Add to favorites">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.8 7.6c0 6.4-8.8 12-8.8 12S3.2 14 3.2 7.6A4.4 4.4 0 0 1 7.6 3.2c1.6 0 3.2.9 4.4 2.3 1.2-1.4 2.8-2.3 4.4-2.3a4.4 4.4 0 0 1 4.4 4.4z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="card-body">
+          <div class="card-head">
+            <h3 class="title">Baking Basics</h3>
+            <div class="price">$ 200</div>
+          </div>
+
+          <p class="desc">Cakes, pastries & desserts from scratch</p>
+
+          <div class="meta">
+            <div class="instructor">
+              <img class="avatar" src="Chief Photos - Download Free High-Quality Pictures _ Freepik.png" alt="Chef avatar">
+              <div class="instr-text">
+                <div class="name">Chef Alon</div>
+                <div class="tag">Online Class</div>
+              </div>
+            </div>
+
+            <div class="rating">
+              <div class="rating-line"></div>
+              <div class="rating-info">
+                <span class="score">4.5</span>
+                <span class="stars">★ ★ ★ ★ ☆</span>
+              </div>
+              <button class="goto" aria-label="open class">›</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- three more cards (repeat) -->
+      <article class="course-card">
+        <div class="card-media">
+          <img src="Home Cooking Recipes _ Healthy, Tasty, Budget Friendly _ Facebook.png" alt="Healthy meal">
+          <button class="fav" aria-label="Add to favorites">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.8 7.6c0 6.4-8.8 12-8.8 12S3.2 14 3.2 7.6A4.4 4.4 0 0 1 7.6 3.2c1.6 0 3.2.9 4.4 2.3 1.2-1.4 2.8-2.3 4.4-2.3a4.4 4.4 0 0 1 4.4 4.4z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="card-body">
+          <div class="card-head">
+            <h3 class="title">Healthy Meals Made Easy</h3>
+            <div class="price">$ 200</div>
+          </div>
+
+          <p class="desc">Quick, balanced, and delicious recipes.</p>
+
+          <div class="meta">
+            <div class="instructor">
+              <img class="avatar" src="Chief Photos - Download Free High-Quality Pictures _ Freepik.png" alt="Chef avatar">
+              <div class="instr-text">
+                <div class="name">Chef Alon</div>
+                <div class="tag">Online Class</div>
+              </div>
+            </div>
+
+            <div class="rating">
+              <div class="rating-line"></div>
+              <div class="rating-info">
+                <span class="score">4.5</span>
+                <span class="stars">★ ★ ★ ★ ☆</span>
+              </div>
+              <button class="goto" aria-label="open class">›</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <div class="card-media">
+          <img src="Chicken Vindaloo Recipe.png" alt="Indian curry">
+          <button class="fav" aria-label="Add to favorites">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.8 7.6c0 6.4-8.8 12-8.8 12S3.2 14 3.2 7.6A4.4 4.4 0 0 1 7.6 3.2c1.6 0 3.2.9 4.4 2.3 1.2-1.4 2.8-2.3 4.4-2.3a4.4 4.4 0 0 1 4.4 4.4z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="card-body">
+          <div class="card-head">
+            <h3 class="title">Indian Spices & Curries</h3>
+            <div class="price">$ 200</div>
+          </div>
+
+          <p class="desc">Unlock the secrets of aromatic flavors.</p>
+
+          <div class="meta">
+            <div class="instructor">
+              <img class="avatar" src="Chief Photos - Download Free High-Quality Pictures _ Freepik.png" alt="Chef avatar">
+              <div class="instr-text">
+                <div class="name">Chef Alon</div>
+                <div class="tag">Online Class</div>
+              </div>
+            </div>
+
+            <div class="rating">
+              <div class="rating-line"></div>
+              <div class="rating-info">
+                <span class="score">4.5</span>
+                <span class="stars">★ ★ ★ ★ ☆</span>
+              </div>
+              <button class="goto" aria-label="open class">›</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="course-card">
+        <div class="card-media">
+          <img src="Mediterranean Fig and Walnut Yogurt Parfait.png" alt="Mediterranean dish">
+          <button class="fav" aria-label="Add to favorites">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20.8 7.6c0 6.4-8.8 12-8.8 12S3.2 14 3.2 7.6A4.4 4.4 0 0 1 7.6 3.2c1.6 0 3.2.9 4.4 2.3 1.2-1.4 2.8-2.3 4.4-2.3a4.4 4.4 0 0 1 4.4 4.4z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="card-body">
+          <div class="card-head">
+            <h3 class="title">Mediterranean Delights</h3>
+            <div class="price">$ 200</div>
+          </div>
+
+          <p class="desc">Fresh, vibrant dishes packed with nutrition.</p>
+
+          <div class="meta">
+            <div class="instructor">
+              <img class="avatar" src="Chief Photos - Download Free High-Quality Pictures _ Freepik.png" alt="Chef avatar">
+              <div class="instr-text">
+                <div class="name">Chef Alon</div>
+                <div class="tag">Online Class</div>
+              </div>
+            </div>
+
+            <div class="rating">
+              <div class="rating-line"></div>
+              <div class="rating-info">
+                <span class="score">4.5</span>
+                <span class="stars">★ ★ ★ ★ ☆</span>
+              </div>
+              <button class="goto" aria-label="open class">›</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <header class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <h1 class="hero__title">
+        Get your Classes <span class="accent">Right Now</span>
+      </h1>
+
+      <a class="btn btn--courses" href="#courses">All Courses</a>
+    </div>
+
+    <!-- overlapping features row -->
+    <section class="features" id="features" aria-label="Main features">
+      <div class="feature">
+       <div class="feature__icon">🔎</div>
+        <h3 class="feature__title">Find Your Courses</h3>
+      </div>
+
+      <div class="feature">
+        <div class="feature__icon">💻</div>
+        <h3 class="feature__title">Learn Online</h3>
+      </div>
+
+      <div class="feature">
+        <div class="feature__icon">🍕</div>
+        <h3 class="feature__title">Make Your Food</h3>
+      </div>
+    </section>
+  </header>
+
+  <!-- horizontal card scroller (carousel style) -->
+  <section class="scroller-wrap" aria-label="Featured classes">
+    <div class="scroller-side">Scroll Now ◀</div>
+
+    <div class="scroller" role="list">
+      <article class="card" role="listitem">
+        <img class="card__media" src="L'Ambiance en salle et en cuisine _ Votre ingrédient secret pour la satisfaction client - Mon équipe CHR.png"kitchen class">
+        <div class="card__body">
+          <h4>Choose Your Class</h4>
+          <p>Select from a wide range of cuisines and skills.</p>
+        </div>
+      </article>
+
+      <article class="card" role="listitem">
+        <img class="card__media" src="How To Be a Better Cook, 21 Tips _ Leiths Online Cookery School.png" alt="live class">
+        <div class="card__body">
+          <h4>Join Live or Watch Anytime</h4>
+          <p>Learn in real-time or access recordings later.</p>
+        </div>
+      </article>
+
+      <article class="card" role="listitem">
+        <img class="card__media" src="Gourmet Dinner Recipes _ Fine Dining Recipes & Easy Gourmet Meals.png" alt="baking">
+        <div class="card__body">
+          <h4>Cook Along & Practice</h4>
+          <p>Follow step-by-step recipes with the chef.</p>
+        </div>
+      </article>
+
+      <!-- duplicate to show overflow -->
+      <article class="card" role="listitem">
+        <img class="card__media" src="Food cooking background on wooden containing food, background, and ingredient, a Food & Drink Photo by Nadia-nb.png" alt="kitchen">
+        <div class="card__body">
+          <h4>Extra Class</h4>
+          <p>More recipes, more fun.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- pricing / plans overlapping panel -->
+  <section class="plans" aria-label="Plans">
+    <div class="plan-list">
+      <div class="plan">
+        <div class="plan__icon">🧑‍💻</div>
+        <h3>Starter Pack</h3>
+        <p class="muted">Free trial, 2 classes included</p>
+      </div>
+
+      <div class="plan">
+        <div class="plan__icon">📆</div>
+        <h3>Monthly Plan</h3>
+        <p class="muted">Unlimited classes, $29/month</p>
+      </div>
+
+      <div class="plan">
+        <div class="plan__icon">💼</div>
+        <h3>Annual Plan</h3>
+        <p class="muted">Save 20%, $279/year</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- testimonial -->
+  <section class="testimonial" aria-label="Testimonials">
+    <div class="testimonial__box">
+      <blockquote>
+        <p>"The classes are easy to follow, and I've learned so many recipes I never thought I could cook at home!" — Sarah L.</p>
+
+        <p>"I love how interactive it is. The chef answered my questions live, and I nailed my first sushi roll!" — Arjun K.</p>
+      </blockquote>
+
+      <div class="avatars" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=000" alt="">
+        <img src="https://images.unsplash.com/photo-1545996124-1b6f2b8a8b3a?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=000" alt="">
+        <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=000" alt="">
+      </div>
+    </div>
+  </section>
+
+
+  <script>
+    // Simple drag-to-scroll for the horizontal scroller
+    (function() {
+      const scroller = document.querySelector('.scroller');
+      if (!scroller) return;
+      let isDown = false;
+      let startX;
+      let scrollLeft;
+
+      scroller.addEventListener('mousedown', (e) => {
+        isDown = true;
+        scroller.classList.add('active');
+        startX = e.pageX - scroller.offsetLeft;
+        scrollLeft = scroller.scrollLeft;
+      });
+      scroller.addEventListener('mouseleave', () => {
+        isDown = false;
+        scroller.classList.remove('active');
+      });
+      scroller.addEventListener('mouseup', () => {
+        isDown = false;
+        scroller.classList.remove('active');
+      });
+      scroller.addEventListener('mousemove', (e) => {
+        if (!isDown) return;
+        e.preventDefault();
+        const x = e.pageX - scroller.offsetLeft;
+        const walk = (x - startX) * 1.5; //scroll-fast
+        scroller.scrollLeft = scrollLeft - walk;
+      });
+    })();
+  </script>
+ 
+  <div class="page-wrap">
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <!-- Replace logo.png with your actual logo file -->
+          <img src="logo.png" alt="My Cooking My Style logo">
+        </div>
+
+        <div class="footer-columns">
+          <div class="col">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Explore Classes</a></li>
+              <li><a href="#">Pricing</a></li>
+              <li><a href="#">Testimonials</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h3>Get in Touch</h3>
+            <ul>
+              <li>Chennai, Guindy</li>
+              <li>+91 38948 27403</li>
+              <li><a href="mailto:Nazer003@gamil.com">Nazer003@gamil.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <a href="#">Terms & Service</a>
+        <a href="#">Privacy & Policy</a>
+      </div>
+    </footer>
+  </div>
+
+
+
+
+
+  
+
+
+
+</body>
+</html>
